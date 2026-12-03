@@ -1,0 +1,5 @@
+def ft_harvest_total():
+    day1_harvest: input("Day 1 harvest:")
+    day2_harvest: input("Day 2 harvest:")
+    day3_harvest: input("Day 3 harvest:")
+    print(f"Total harvest: {day1_harvest + day2_harvest + day3_harvest}")
